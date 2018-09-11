@@ -12,4 +12,4 @@ This software features a procedural world graphic engine written using OpenGL. F
 - HDR Tone mapping
 - Depth of field
 
-![Screenshot of the resulting procedural world](https://ibb.co/kVrKs9)
+![Screenshot of the procedural world](https://image.ibb.co/n2SsC9/procedural_world_ss.png)
